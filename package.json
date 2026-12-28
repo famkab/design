@@ -1,0 +1,21 @@
+{
+  "name": "famkab-design",
+  "private": true,
+  "type": "module",
+  "description": "Fatima's site: writing and work, built with Eleventy",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "check:html": "html-validate \"_site/**/*.html\"",
+    "check:links": "node tools/check-links.mjs",
+    "check:a11y": "node tools/check-a11y.mjs",
+    "check": "npm run check:html && npm run check:links && npm run check:a11y"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
+    "axe-core": "^4.14.1",
+    "html-validate": "^11.30.0",
+    "playwright-core": "^1.66.1"
+  }
+}

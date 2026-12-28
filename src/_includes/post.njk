@@ -1,0 +1,9 @@
+---
+layout: base.njk
+section: writing
+---
+<div class="wrap wrap--post"><header class="dd-article__head"><h1>{{ title }}</h1><p class="dd-meta">By fatima. <time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time>, {{ page.rawInput | readingTime }}</p></header></div>
+<div class="wrap dd-lined"><article class="dd-article">
+{{ content | safe }}
+</article></div>
+<div class="wrap wrap--more"><p class="dd-body column" id="end">Read <a class="dd-link" href="/writing/">more of my writing</a>, or <a class="dd-link" href="/feed.xml" data-goatcounter-click="feed" data-goatcounter-title="Opened the feed for reader apps">follow in a reader app</a>.</p></div>

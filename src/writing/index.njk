@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Writing
+section: writing
+description: Stories about the things Fatima makes, the people she makes them with, and what she would do differently.
+---
+<div class="wrap wrap--page"><div class="column stack-64">
+<div class="stack-14"><h1 class="page-title">Writing</h1><p class="dd-body">Stories about the things I make, the people I make them with, and what I would do differently.</p></div>
+{% if collections.posts.length %}<ul class="dd-list">
+{% for post in collections.posts %}<li><div><h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2><p class="dd-body">{{ post.data.description }}</p><p class="dd-meta">{{ post.date | longDate }}, {{ post.rawInput | readingTime }}</p></div></li>
+{% endfor %}</ul>{% else %}<p class="dd-body">Nothing here yet.</p>{% endif %}</div></div>

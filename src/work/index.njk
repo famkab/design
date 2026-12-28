@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Work
+section: work
+description: What Fatima is working on, in youth employment and opportunity at Greater Manchester Combined Authority.
+---
+<div class="wrap wrap--page"><div class="column stack-64">
+<div class="stack-14"><h1 class="page-title">Work</h1><p class="dd-body">I’m currently a Programme Manager and Service Designer at Greater Manchester Combined Authority, where I work on youth employment and opportunity in the Education, Work and Skills team.</p><p class="dd-body">This is what I’m working on.</p></div>
+<div class="stack-56">
+{% for project in collections.projects %}<article class="dd-project"><div><h2><a href="{{ project.url }}">{{ project.data.title }}</a></h2><p class="dd-body">{{ project.data.summary }}</p><p class="dd-meta">{{ project.data.where }}, {{ project.rawInput | readingTime }}</p></div></article>
+{% endfor %}</div>
+</div></div>

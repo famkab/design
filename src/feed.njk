@@ -1,0 +1,21 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>{{ site.name }}, writing</title>
+<link href="{{ build.url }}/feed.xml" rel="self"/>
+<link href="{{ build.url }}/"/>
+<updated>{% if collections.posts.length %}{{ collections.posts[0].date | dateToRfc3339 }}{% else %}2026-12-28T00:00:00Z{% endif %}</updated>
+<id>{{ build.url }}/</id>
+<author><name>{{ site.name }}</name></author>
+{% for post in collections.posts %}<entry>
+<title>{{ post.data.title }}</title>
+<link href="{{ build.url }}{{ post.url }}"/>
+<updated>{{ post.date | dateToRfc3339 }}</updated>
+<id>{{ build.url }}{{ post.url }}</id>
+<summary>{{ post.data.description }}</summary>
+<content type="html">{{ post.content | renderTransforms(post.data.page, build.url) }}</content>
+</entry>
+{% endfor %}</feed>
