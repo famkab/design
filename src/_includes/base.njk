@@ -19,10 +19,10 @@
 <link rel="icon" href="/assets/images/icon.svg" type="image/svg+xml">
 <link rel="alternate" href="/feed.xml" type="application/atom+xml" title="{{ site.name }}, writing">
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/theme.js"></script>
-<script src="/assets/site.js" defer></script>
-{% if site.goatcounter %}<script src="/assets/analytics.js" data-code="{{ site.goatcounter }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/site.css' | fresh }}">
+<script src="{{ '/assets/theme.js' | fresh }}"></script>
+<script src="{{ '/assets/site.js' | fresh }}" defer></script>
+{% if site.goatcounter %}<script src="{{ '/assets/analytics.js' | fresh }}" data-code="{{ site.goatcounter }}" defer></script>
 {% endif %}</head>
 <body class="dd">
 <a class="skip" href="#main">Skip to the page</a>

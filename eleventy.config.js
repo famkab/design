@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import rss from "@11ty/eleventy-plugin-rss";
 
@@ -16,6 +18,9 @@ export default function (config) {
 
   config.addCollection("posts", (api) => api.getFilteredByTag("post").sort((a, b) => b.date - a.date));
   config.addCollection("projects", (api) => api.getFilteredByTag("project").sort((a, b) => (a.data.order || 0) - (b.data.order || 0)));
+
+  // Adds a short code to a file's address that changes when the file does, so browsers never show a new page with old styles.
+  config.addFilter("fresh", (path) => `${path}?v=${createHash("sha256").update(readFileSync(`src${path}`)).digest("hex").slice(0, 8)}`);
 
   // Reading time, counted from the words on the page.
   config.addFilter("readingTime", (text) => `${Math.max(1, Math.round(words(text) / 230))} minute read`);
