@@ -134,7 +134,7 @@ body{margin:0;min-height:100vh}
 .dd p.column,.dd dl.column{margin-left:auto;margin-right:auto}
 .dd figure img{height:auto}.dd-screens img,.deck img{object-fit:cover}
 .stack-14,.stack-32,.stack-56,.stack-64,.stack-72{display:flex;flex-direction:column}
-.stack-14{gap:14px}.stack-32{gap:32px}.stack-56{gap:56px}.stack-64{gap:64px}.stack-72{gap:72px}
+.stack-14{gap:14px}.stack-20{display:flex;flex-direction:column;gap:20px}.stack-32{gap:32px}.stack-56{gap:56px}.stack-64{gap:64px}.stack-72{gap:72px}
 .dd .page-title{font-weight:500;font-size:44px;line-height:1.15}
 .dd-bar a.dd-bar__name{font-size:20px}
 .dd-home{gap:14px}.dd-home p{text-align:center;text-wrap:balance}.home-list{margin-top:64px}.dd .home-doodle{width:210px;height:140px}
@@ -183,4 +183,5 @@ body{margin:0;min-height:100vh}
 /* bold: key words to skim. highlight (dd-mark): the one line to remember in a section */
 .dd-body strong,.dd-article strong,.dd-summary dd strong,.dd-body b,.dd-article b{font-weight:600;color:var(--ink)}
 .dd .dd-mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:3px}
+.dd .dd-meta .dd-mark{color:var(--ink)}
 .press{display:flex;flex-direction:column;gap:20px}
