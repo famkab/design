@@ -32,16 +32,20 @@
 <nav id="menu" aria-label="Main">
 {%- if collections.posts.length %}<a href="/writing/"{% if section == "writing" %} aria-current="page"{% endif %}>writing</a>{% endif -%}
 <a href="/work/"{% if section == "work" %} aria-current="page"{% endif %}>work</a>
-{%- if noHello %}<a href="/#hello">say hello</a>{% else %}<a href="#hello">say hello</a>{% endif -%}
+<a href="#hello">say hello</a>
 <a href="/press/"{% if section == "press" %} aria-current="page"{% endif %}>in the press</a></nav>
 <button class="dd-switch" type="button" aria-label="Switch to night"><img class="dd-doodle moon" src="/assets/images/moon.svg" alt="" width="32" height="32"><img class="dd-doodle sun" src="/assets/images/sun.svg" alt="" width="32" height="32"></button>
 </header></div>
 <main id="main"{% if readToEnd %} data-read="{{ readToEnd }}"{% endif %}>
 {{ content | safe }}
 </main>
-<div class="wrap wrap--foot"><footer class="column">
-{% if not noHello %}<p class="hello" id="hello">Want to talk about any of this? {% if site.email %}<a class="dd-link" href="mailto:{{ site.email }}" data-goatcounter-click="email" data-goatcounter-title="Pressed Email me">Email me</a> or <a class="dd-link" href="{{ site.linkedin }}" data-goatcounter-click="linkedin" data-goatcounter-title="Opened my LinkedIn">find me on LinkedIn</a>{% else %}<a class="dd-link" href="{{ site.linkedin }}" data-goatcounter-click="linkedin" data-goatcounter-title="Opened my LinkedIn">Find me on LinkedIn</a>{% endif %}.</p>
-{% endif %}{% if site.goatcounter %}<p class="dd-meta small-print"><a class="dd-link" href="/privacy/">Privacy</a></p>{% endif %}
+<div class="wrap wrap--foot"><footer class="column" id="hello">
+<svg class="foot-line" viewBox="0 0 680 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 4 C60 2 120 6 190 4 C260 2 330 5.5 410 3.5 C480 2 560 5.5 678 4" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg>
+<div class="foot-row"><p class="dd-label">say hello</p>
+{% if site.email %}<a href="mailto:{{ site.email }}" data-goatcounter-click="email" data-goatcounter-title="Pressed email">email</a>
+{% endif %}<a href="{{ site.linkedin }}" data-goatcounter-click="linkedin" data-goatcounter-title="Opened my LinkedIn">linkedin</a>
+{% if site.goatcounter %}<a class="foot-end" href="/privacy/"{% if page.url == "/privacy/" %} aria-current="page"{% endif %}>privacy</a>
+{% endif %}</div>
 </footer></div>
 </body>
 </html>
