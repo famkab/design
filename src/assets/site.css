@@ -148,7 +148,8 @@ body{margin:0;min-height:100vh}
 .foot-row a{display:inline-flex;align-items:center;min-height:44px;font-size:19px;color:var(--ink);text-decoration:none}
 .foot-row a:hover,.foot-row a[aria-current]{text-decoration:underline wavy 1.5px;text-underline-offset:7px}
 .foot-end{margin-left:auto}
-.dd .foot-note{margin-top:6px}
+.dd .foot-note{margin-top:22px;font-family:var(--font-hand);line-height:1.5;text-align:center;text-wrap:balance}
+@media (max-width:600px){.foot-row{gap:0 18px}}
 [data-theme="day"] .sun,[data-theme="night"] .moon{display:none}
 /* A link to another page of this site, handwritten like the menu. dd-link is for links in a sentence, and links that leave it */
 .dd .inside{display:inline-flex;align-items:center;gap:12px;min-height:var(--target-min);margin:-6px 0;font-family:var(--font-hand);font-size:20px;line-height:1.4;color:var(--ink);text-decoration:none}
