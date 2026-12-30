@@ -12,10 +12,10 @@ eleventyExcludeFromCollections: true
 <author><name>{{ site.name }}</name></author>
 {% for post in collections.posts %}<entry>
 <title>{{ post.data.title }}</title>
-<link href="{{ build.url }}{{ post.url }}"/>
+<link href="{{ build.url }}{{ post.url }}?utm_campaign=feed&amp;utm_source=reader-app"/>
 <updated>{{ post.date | dateToRfc3339 }}</updated>
 <id>{{ build.url }}{{ post.url }}</id>
 <summary>{{ post.data.description }}</summary>
-<content type="html">{{ post.content | renderTransforms(post.data.page, build.url) }}</content>
+<content type="html">{{ post.content | withoutDrawings | renderTransforms(post.data.page, build.url) }}</content>
 </entry>
 {% endfor %}</feed>

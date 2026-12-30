@@ -26,6 +26,11 @@ export default function (config) {
   config.addFilter("readingTime", (text) => `${Math.max(1, Math.round(words(text) / 230))} minute read`);
   config.addFilter("longDate", (date) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(date));
   config.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
+  // The date stamp on a post: 28, then DEC 2026.
+  config.addFilter("stampDay", (date) => date.toISOString().slice(8, 10));
+  config.addFilter("stampMonth", (date) => `${["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"][date.getUTCMonth()]} ${date.getUTCFullYear()}`);
+  // Reader apps don't have this site's colours, so shapes drawn in the page are left out of the feed.
+  config.addFilter("withoutDrawings", (html) => (html || "").replace(/<svg[\s\S]*?<\/svg>/g, ""));
 }
 
 export const config = {

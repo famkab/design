@@ -18,7 +18,7 @@ My site: writing and work. Built with [Eleventy](https://www.11ty.dev/) and host
 
 1. Open `src/writing/what-a-card-game-taught-me.md`, or copy it for a new post. The file name becomes the address.
 2. Write under the second `---`.
-3. When it is ready, set the date and delete the line `draft: true`.
+3. When it is ready, set the date, which becomes the stamp at the top, and delete the line `draft: true`.
 
 A draft stays off the live site. When the first post goes out, "writing" appears in the menu, the post appears on Home, and the bookmark card appears on Beeline. Reading times are counted from the words. The repository is public, so a draft that has been pushed can still be read on GitHub.
 
@@ -40,6 +40,7 @@ Needs [Node](https://nodejs.org/) 22 or newer. In the folder, run `npm install` 
 |---|---|
 | Which pages do people read? | Visits to each page |
 | Where do they find me? | Referrers, such as LinkedIn or another blog |
+| Do they come from a reader app? | The campaign called `feed` |
 | Do they stay to the end? | `read-to-end-beeline` and `read-to-end-card-game-post`, beside visits to that page |
 | Does Beeline lead people to my writing? | `beeline-to-card-game-post` |
 | Do people check the press links? | Names starting `press-` |

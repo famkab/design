@@ -5,7 +5,7 @@ section: work
 description: What Fatima is working on now at Greater Manchester Combined Authority, and what she worked on before.
 ---
 <div class="wrap wrap--page"><div class="column stack-64">
-<div class="stack-14"><h1 class="page-title">Work</h1><p class="dd-body">I’m currently a Programme Manager and Service Designer at Greater Manchester Combined Authority, where I work on youth employment and opportunity in the Education, Work and Skills team.</p></div>
+<div class="stack-14"><h1 class="page-title">Work</h1><p class="dd-body">I’m a service and product designer, and I manage programmes too. I make and test things with the people they’re for, and use evidence to see what’s working. These are some of the things I’ve helped make.</p></div>
 <section class="stack-20"><p class="dd-label">What I’m working on now</p>
 {% for project in collections.projects %}<article class="dd-project"><div><h2><a href="{{ project.url }}">{{ project.data.title }}</a></h2><p class="dd-body">{{ project.data.summary | safe }}</p><p class="dd-meta">{{ project.data.where }}, {{ project.rawInput | readingTime }}</p></div></article>
 {% endfor %}</section>
