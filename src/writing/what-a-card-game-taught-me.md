@@ -3,10 +3,9 @@ layout: post.njk
 title: what a card game taught me about service design
 description: What a deck of cards showed me about helping young people explore, and about the people around them.
 opening: “I don’t know.” It’s what we often heard when we asked young people about their future jobs. So we took a step back, and put some cards on the table.
-date: 2026-12-30
+date: 2026-12-31
 tags: post
 readToEnd: card-game-post
-draft: true
 ---
 
 “I don’t know.”
