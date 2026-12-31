@@ -45,7 +45,6 @@ Needs [Node](https://nodejs.org/) 22 or newer. In the folder, run `npm install` 
 | Does Beeline lead people to my writing? | `beeline-to-card-game-post` |
 | Do people check the press links? | Names starting `press-` |
 | Do people get in touch? | `email` and `linkedin` |
-| Do people want to follow along? | `feed` |
 
 "To the end" means someone reached the last section after at least 20 seconds on the page.
 
